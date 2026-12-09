@@ -117,7 +117,7 @@
       "text": "Today I met with PM @narendramodi to discuss Anthropic's expansion to India—where Claude Code use is up 5× since June. How India deploys AI across critical sectors like education, healthcare, and agriculture for over a billion people will be essential in shaping the future of AI.",
       "url": "https://x.com/DarioAmodei/status/1977010693460443151",
       "timestamp": "2025-10-11T13:57:35Z",
-      "likes": 9728,
+      "likes": 9727,
       "retweets": 800,
       "replies": 477,
       "media": [
@@ -223,8 +223,8 @@
       "text": "The Urgency of Interpretability: Why it's crucial that we understand how AI models work https://www.darioamodei.com/post/the-urgency-of-interpretability",
       "url": "https://x.com/DarioAmodei/status/1915515160607023391",
       "timestamp": "2025-04-24T21:16:17Z",
-      "likes": 3598,
-      "retweets": 587,
+      "likes": 3600,
+      "retweets": 586,
       "replies": 372,
       "media": []
     },
@@ -355,8 +355,8 @@
       "text": "My thoughts on China, export controls and two possible futures https://darioamodei.com/on-deepseek-and-export-controls",
       "url": "https://x.com/DarioAmodei/status/1884636410839535967",
       "timestamp": "2025-01-29T16:15:09Z",
-      "likes": 6313,
-      "retweets": 1101,
+      "likes": 6314,
+      "retweets": 1102,
       "replies": 1266,
       "media": []
     },
@@ -496,7 +496,7 @@
       "text": "Machines of Loving Grace: my essay on how AI could transform the world for the better\n\nhttps://darioamodei.com/machines-of-loving-grace",
       "url": "https://x.com/DarioAmodei/status/1844830404064288934",
       "timestamp": "2024-10-11T20:00:18Z",
-      "likes": 5548,
+      "likes": 5550,
       "retweets": 1202,
       "replies": 0,
       "media": []
@@ -1093,7 +1093,7 @@
       "media": []
     }
   ],
-  "updated": "2026-12-09T03:15:40Z",
+  "updated": "2026-12-09T19:59:35Z",
   "accounts": 13,
-  "successful_fetches": 5
+  "successful_fetches": 1
 }
