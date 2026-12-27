@@ -1,6 +1,19 @@
 {
   "tweets": [
     {
+      "id": "2137009519335182585",
+      "handle": "elonmusk",
+      "name": "Elon Musk",
+      "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_200x200.jpg",
+      "text": "As soon as possible, SpaceX will transfer 2 shares to every child in America whose account was claimed after the initial transfer happened last week",
+      "url": "https://x.com/elonmusk/status/2137009519335182585",
+      "timestamp": "2026-12-27T02:15:47Z",
+      "likes": 39211,
+      "retweets": 2880,
+      "replies": 2754,
+      "media": []
+    },
+    {
       "id": "2136138812992725162",
       "handle": "AravSrinivas",
       "name": "Aravind Srinivas",
@@ -8,22 +21,9 @@
       "text": "We've given 100,000 credits to all Perplexity Mac App and CLI paying users (applies till Jan 2nd, 11:59 PM PT). Enjoy coding with Perplexity over the holidays!",
       "url": "https://x.com/AravSrinivas/status/2136138812992725162",
       "timestamp": "2026-12-24T16:35:55Z",
-      "likes": 661,
-      "retweets": 38,
-      "replies": 98,
-      "media": []
-    },
-    {
-      "id": "2135465970013499459",
-      "handle": "elonmusk",
-      "name": "Elon Musk",
-      "avatar": "https://pbs.twimg.com/profile_images/2122506092437504001/NSS4RHyZ_200x200.jpg",
-      "text": "Today marks the first time in history that an orbital rocket has been recovered in its entirety!!\n\nBoth ship and booster are in good shape and will be reflown. Reusability is the fundamental breakthrough needed to make life multiplanetary, as it is, for practical purposes,",
-      "url": "https://x.com/elonmusk/status/2135465970013499459",
-      "timestamp": "2026-12-22T20:02:16Z",
-      "likes": 320214,
-      "retweets": 37583,
-      "replies": 15674,
+      "likes": 753,
+      "retweets": 43,
+      "replies": 99,
       "media": []
     },
     {
@@ -47,7 +47,7 @@
       "text": "I took delivery of a beautiful new shiny HW4 Tesla Model X today, so I immediately took it out for an FSD test drive, a bit like I used to do almost daily for 5 years. Basically... I'm amazed - it drives really, really well, smooth, confident, noticeably better than what I'm used",
       "url": "https://x.com/karpathy/status/1988705360723763242",
       "timestamp": "2025-11-12T20:28:01Z",
-      "likes": 27295,
+      "likes": 27296,
       "retweets": 2720,
       "replies": 927,
       "media": []
@@ -60,7 +60,7 @@
       "text": "@guy_dar1 There is no AI approach that can do what these babies do, not even close. The sample efficiency gap (at equal space dimensionality) is 3-4 OOM.\n\nSo if the bar is \"baby level invention\", AI isn't anywhere close.",
       "url": "https://x.com/fchollet/status/1984040993726058956",
       "timestamp": "2025-10-30T23:33:29Z",
-      "likes": 8932,
+      "likes": 8931,
       "retweets": 59,
       "replies": 14,
       "media": []
@@ -73,8 +73,8 @@
       "text": "Crawling isn't innate (unlike walking). Every baby must *invent* crawling, from scratch, using extremely little data, and no reference to imitate. Which is why different babies end up with different ways of crawling.\n\nSometimes people tell me, \"you say AI isn't intelligent until",
       "url": "https://x.com/fchollet/status/1984014438673113477",
       "timestamp": "2025-10-30T21:47:58Z",
-      "likes": 131776,
-      "retweets": 7997,
+      "likes": 131750,
+      "retweets": 7998,
       "replies": 319,
       "media": []
     },
@@ -86,7 +86,7 @@
       "text": "YouTube and Maps are the hardest. Maybe even impossible. \n\nThe rest are hard but doable.",
       "url": "https://x.com/AravSrinivas/status/1981450807938596955",
       "timestamp": "2025-10-23T20:01:00Z",
-      "likes": 17479,
+      "likes": 17471,
       "retweets": 827,
       "replies": 846,
       "media": []
@@ -99,8 +99,8 @@
       "text": "You can now track insider trading on Perplexity Finance. We will be adding politician trading shortly.",
       "url": "https://x.com/AravSrinivas/status/1978941079182545338",
       "timestamp": "2025-10-16T21:48:14Z",
-      "likes": 19900,
-      "retweets": 1107,
+      "likes": 19901,
+      "retweets": 1106,
       "replies": 503,
       "media": [
         {
@@ -117,7 +117,7 @@
       "text": "Today I met with PM @narendramodi to discuss Anthropic's expansion to India—where Claude Code use is up 5× since June. How India deploys AI across critical sectors like education, healthcare, and agriculture for over a billion people will be essential in shaping the future of AI.",
       "url": "https://x.com/DarioAmodei/status/1977010693460443151",
       "timestamp": "2025-10-11T13:57:35Z",
-      "likes": 9730,
+      "likes": 9727,
       "retweets": 803,
       "replies": 481,
       "media": [
@@ -135,7 +135,7 @@
       "text": "RIP Vibe Coding \nFeb 2025 - Oct 2025",
       "url": "https://x.com/swyx/status/1975711519506833424",
       "timestamp": "2025-10-07T23:55:07Z",
-      "likes": 5250,
+      "likes": 5248,
       "retweets": 193,
       "replies": 264,
       "media": []
@@ -148,7 +148,7 @@
       "text": "The most interesting fact about this globalized chain is the number of irreplaceable single points of failure. There's only one company that can make these chips at scale. It runs on equipment that only one company can make. Out of parts that only one company can make.",
       "url": "https://x.com/fchollet/status/1960080110335480202",
       "timestamp": "2025-08-25T20:41:29Z",
-      "likes": 10727,
+      "likes": 10723,
       "retweets": 453,
       "replies": 90,
       "media": []
@@ -161,7 +161,7 @@
       "text": "NVIDA chips are manufactured by TSMC, a Taiwanese company. They're created using EUV lithography machines manufactured by ASML, a Dutch company. These machines consist of &gt;50% of German parts (by value), in particular ZEISS optics.",
       "url": "https://x.com/fchollet/status/1960079432548516310",
       "timestamp": "2025-08-25T20:38:47Z",
-      "likes": 32702,
+      "likes": 32690,
       "retweets": 2088,
       "replies": 235,
       "media": []
@@ -174,7 +174,7 @@
       "text": "This is a remarkable claim given what I have heard alleged that Elon does to manipulate X to benefit himself and his own companies and harm his competitors and people he doesn't like.",
       "url": "https://x.com/sama/status/1955094792804720660",
       "timestamp": "2025-08-12T02:31:37Z",
-      "likes": 79104,
+      "likes": 79100,
       "retweets": 4752,
       "replies": 4377,
       "media": []
@@ -187,7 +187,7 @@
       "text": "You are spending too much time with an LLM if this joke hits the spot!",
       "url": "https://x.com/bindureddy/status/1937359502694854713",
       "timestamp": "2025-06-24T03:57:54Z",
-      "likes": 12411,
+      "likes": 12407,
       "retweets": 887,
       "replies": 174,
       "media": [
@@ -205,8 +205,8 @@
       "text": "the highest sense of purpose is dharma",
       "url": "https://x.com/AravSrinivas/status/1920924933267325435",
       "timestamp": "2025-05-09T19:32:47Z",
-      "likes": 33683,
-      "retweets": 4072,
+      "likes": 33676,
+      "retweets": 4070,
       "replies": 333,
       "media": [
         {
@@ -223,8 +223,8 @@
       "text": "The Urgency of Interpretability: Why it's crucial that we understand how AI models work https://www.darioamodei.com/post/the-urgency-of-interpretability",
       "url": "https://x.com/DarioAmodei/status/1915515160607023391",
       "timestamp": "2025-04-24T21:16:17Z",
-      "likes": 3594,
-      "retweets": 585,
+      "likes": 3595,
+      "retweets": 584,
       "replies": 376,
       "media": []
     },
@@ -236,8 +236,8 @@
       "text": "can yall please chill on generating images this is insane our team needs sleep",
       "url": "https://x.com/sama/status/1906210479695126886",
       "timestamp": "2025-03-30T05:02:48Z",
-      "likes": 117711,
-      "retweets": 5613,
+      "likes": 117696,
+      "retweets": 5614,
       "replies": 6284,
       "media": []
     },
@@ -267,7 +267,7 @@
       "text": "I wrote a quick new post on \"Digital Hygiene\".\n\nBasically there are some no-brainer decisions you can make in your life to dramatically improve the privacy and security of your computing and this post goes over some of them. Blog post link in the reply, but copy pasting below",
       "url": "https://x.com/karpathy/status/1902046003567718810",
       "timestamp": "2025-03-18T17:14:40Z",
-      "likes": 28129,
+      "likes": 28130,
       "retweets": 3623,
       "replies": 720,
       "media": [
@@ -285,8 +285,8 @@
       "text": "All of the billions spent on AI innovation just so we can get these beautiful cat videos",
       "url": "https://x.com/bindureddy/status/1898364509758300568",
       "timestamp": "2025-03-08T13:25:43Z",
-      "likes": 244702,
-      "retweets": 29828,
+      "likes": 244669,
+      "retweets": 29829,
       "replies": 4740,
       "media": []
     },
@@ -298,8 +298,8 @@
       "text": "Agency &gt; Intelligence\n\nI had this intuitively wrong for decades, I think due to a pervasive cultural veneration of intelligence, various entertainment/media, obsession with IQ etc. Agency is significantly more powerful and significantly more scarce. Are you hiring for agency? Are",
       "url": "https://x.com/karpathy/status/1894099637218545984",
       "timestamp": "2025-02-24T18:58:38Z",
-      "likes": 53388,
-      "retweets": 9933,
+      "likes": 53385,
+      "retweets": 9932,
       "replies": 2025,
       "media": []
     },
@@ -311,8 +311,8 @@
       "text": "Great to meet you once again, Prime Minister @narendramodi ji, at Paris!",
       "url": "https://x.com/AravSrinivas/status/1889068008024195373",
       "timestamp": "2025-02-10T21:44:44Z",
-      "likes": 26136,
-      "retweets": 1018,
+      "likes": 26135,
+      "retweets": 1017,
       "replies": 200,
       "media": [
         {
@@ -329,9 +329,9 @@
       "text": "no thank you but we will buy twitter for $9.74 billion if you want",
       "url": "https://x.com/sama/status/1889059531625464090",
       "timestamp": "2025-02-10T21:11:04Z",
-      "likes": 216154,
+      "likes": 216149,
       "retweets": 16708,
-      "replies": 11347,
+      "replies": 11346,
       "media": []
     },
     {
@@ -342,8 +342,8 @@
       "text": "There's a new kind of coding I call \"vibe coding\", where you fully give in to the vibes, embrace exponentials, and forget that the code even exists. It's possible because the LLMs (e.g. Cursor Composer w Sonnet) are getting too good. Also I just talk to Composer with SuperWhisper",
       "url": "https://x.com/karpathy/status/1886192184808149383",
       "timestamp": "2025-02-02T23:17:15Z",
-      "likes": 38102,
-      "retweets": 3847,
+      "likes": 38098,
+      "retweets": 3846,
       "replies": 1503,
       "media": []
     },
@@ -355,7 +355,7 @@
       "text": "My thoughts on China, export controls and two possible futures https://darioamodei.com/on-deepseek-and-export-controls",
       "url": "https://x.com/DarioAmodei/status/1884636410839535967",
       "timestamp": "2025-01-29T16:15:09Z",
-      "likes": 6314,
+      "likes": 6315,
       "retweets": 1101,
       "replies": 1271,
       "media": []
@@ -368,7 +368,7 @@
       "text": "deepseek's r1 is an impressive model, particularly around what they're able to deliver for the price.\n\nwe will obviously deliver much better models and also it's legit invigorating to have a new competitor! we will pull up some releases.",
       "url": "https://x.com/sama/status/1884066337103962416",
       "timestamp": "2025-01-28T02:29:53Z",
-      "likes": 80731,
+      "likes": 80725,
       "retweets": 5956,
       "replies": 6090,
       "media": []
@@ -381,7 +381,7 @@
       "text": "funny, they never sent me one of these for contributing to democrats...",
       "url": "https://x.com/sama/status/1880303311842341152",
       "timestamp": "2025-01-17T17:16:58Z",
-      "likes": 72233,
+      "likes": 72230,
       "retweets": 8921,
       "replies": 3951,
       "media": [
@@ -403,8 +403,8 @@
       "text": "Had the honor to meet Prime Minister @narendramodi ji. We had a great conversation about the potential for AI adoption in India and across the world. Really inspired by Modi Ji’s dedication to stay updated on the topic and his remarkable vision for the future.",
       "url": "https://x.com/AravSrinivas/status/1873020346737279341",
       "timestamp": "2024-12-28T14:57:04Z",
-      "likes": 24010,
-      "retweets": 1942,
+      "likes": 24006,
+      "retweets": 1943,
       "replies": 802,
       "media": [
         {
@@ -434,7 +434,7 @@
       "text": "I do not write posts on X.\nI tweet links to posts on other platforms.\nI like and retweet (occasionally)\nI comment on friends' tweets (rarely)\nFollow me on...⬇️⬇️⬇️",
       "url": "https://x.com/ylecun/status/1862598063275061484",
       "timestamp": "2024-11-29T20:42:38Z",
-      "likes": 2451,
+      "likes": 2452,
       "retweets": 132,
       "replies": 1128,
       "media": []
@@ -447,9 +447,9 @@
       "text": "I am out of the country and having to watch CNN! \n\nIt’s pretty insane - there is no real news or reporting \n\nThey spend all day chatting about stuff that happens on Twitter and fear mongering about Trump’s cabinet picks or campaign promises! \n\nThis is what the rest of the world",
       "url": "https://x.com/bindureddy/status/1858695850513625107",
       "timestamp": "2024-11-19T02:16:38Z",
-      "likes": 16885,
-      "retweets": 2174,
-      "replies": 1034,
+      "likes": 16881,
+      "retweets": 2173,
+      "replies": 1033,
       "media": []
     },
     {
@@ -460,9 +460,9 @@
       "text": "It is morning in America again",
       "url": "https://x.com/elonmusk/status/1854201929519247803",
       "timestamp": "2024-11-06T16:39:24Z",
-      "likes": 2220855,
-      "retweets": 194613,
-      "replies": 65844,
+      "likes": 2220673,
+      "retweets": 194597,
+      "replies": 65833,
       "media": [
         {
           "type": "photo",
@@ -478,9 +478,9 @@
       "text": "🇺🇸🇺🇸The future is gonna be so 🔥 🇺🇸🇺🇸",
       "url": "https://x.com/elonmusk/status/1854026234339938528",
       "timestamp": "2024-11-06T05:01:15Z",
-      "likes": 2452837,
-      "retweets": 189630,
-      "replies": 55905,
+      "likes": 2452608,
+      "retweets": 189609,
+      "replies": 55884,
       "media": [
         {
           "type": "photo",
@@ -509,9 +509,9 @@
       "text": "Umm, Elon is getting an insane amount of hate for his political views! \n\nI thought the idea was to stop the hate and spread the joy! 😂😂\n\nSo how about NOT attacking, censoring and canceling people for their politcs",
       "url": "https://x.com/bindureddy/status/1843041274347290683",
       "timestamp": "2024-10-06T21:30:56Z",
-      "likes": 20644,
+      "likes": 20640,
       "retweets": 2230,
-      "replies": 1697,
+      "replies": 1696,
       "media": []
     },
     {
@@ -522,7 +522,7 @@
       "text": "@elonmusk @realDonaldTrump @KamalaHarris The biggest loser in the debate was ABC news",
       "url": "https://x.com/bindureddy/status/1833748746854715705",
       "timestamp": "2024-09-11T06:05:45Z",
-      "likes": 71569,
+      "likes": 71566,
       "retweets": 2320,
       "replies": 1219,
       "media": []
@@ -535,7 +535,7 @@
       "text": "I saw an AI engineer today\n\nNo cursor.\nNo claude 3.5 sonnet.\nNo aider.\n\nHe just sat there.\nCoding without running an LLM every other minute.\nLike a psychopath.",
       "url": "https://x.com/swyx/status/1830335212120854731",
       "timestamp": "2024-09-01T20:01:35Z",
-      "likes": 8577,
+      "likes": 8572,
       "retweets": 360,
       "replies": 216,
       "media": []
@@ -548,8 +548,8 @@
       "text": "You know @elonmusk, I really feel sorry for you and your family to have been infected by a mind virus.\nBut the best defense against a mind virus is intelligence, knowledge, and science.\n\nFighting a mind virus by promoting other mental pathogens, like Trumpism, conspiracy",
       "url": "https://x.com/ylecun/status/1816425693380481249",
       "timestamp": "2024-07-25T10:50:07Z",
-      "likes": 15362,
-      "retweets": 1520,
+      "likes": 15361,
+      "retweets": 1519,
       "replies": 2099,
       "media": []
     },
@@ -561,7 +561,7 @@
       "text": "@elonmusk Your smartest friends aren't very smart.",
       "url": "https://x.com/ylecun/status/1815125133448671363",
       "timestamp": "2024-07-21T20:42:09Z",
-      "likes": 13129,
+      "likes": 13128,
       "retweets": 399,
       "replies": 883,
       "media": []
@@ -574,7 +574,7 @@
       "text": "X is a $44 billion propaganda machine. Yet it attempts to disguise itself as a defender of unfettered free speech, a source of factual information, and a substitute for professional journalism.",
       "url": "https://x.com/ylecun/status/1814932356404314442",
       "timestamp": "2024-07-21T07:56:08Z",
-      "likes": 12549,
+      "likes": 12548,
       "retweets": 1361,
       "replies": 2717,
       "media": []
@@ -587,7 +587,7 @@
       "text": "⚡️ Excited to share that I am starting an AI+Education company called Eureka Labs. \nThe announcement:\n\n---\nWe are Eureka Labs and we are building a new kind of school that is AI native.\n\nHow can we approach an ideal experience for learning something new? For example, in the case",
       "url": "https://x.com/karpathy/status/1813263734707790301",
       "timestamp": "2024-07-16T17:25:37Z",
-      "likes": 27414,
+      "likes": 27413,
       "retweets": 3543,
       "replies": 1493,
       "media": [
@@ -618,8 +618,8 @@
       "text": "My opinion of @elonmusk\nI like his cars (I own a 2015 S, and 2023 S), his rockets, his solar energy systems, and his satellite communication system.\nI also like his positions on open source and patents.\n\nBut I very much disagree with him on a number of issues.\n\nI disagree with",
       "url": "https://x.com/ylecun/status/1797270661192155427",
       "timestamp": "2024-06-02T14:14:51Z",
-      "likes": 16511,
-      "retweets": 1812,
+      "likes": 16510,
+      "retweets": 1811,
       "replies": 2455,
       "media": []
     },
@@ -631,7 +631,7 @@
       "text": "@elonmusk @bneiluj @how_many_roads_ Over 80 technical papers published since January 2022.\nWhat about you?\nhttps://scholar.google.com/citations?hl=en&user=WLN3QrAAAAAJ&view_op=list_works&sortby=pubdate",
       "url": "https://x.com/ylecun/status/1795219718837616775",
       "timestamp": "2024-05-27T22:25:09Z",
-      "likes": 16164,
+      "likes": 16163,
       "retweets": 719,
       "replies": 441,
       "media": []
@@ -644,8 +644,8 @@
       "text": "Apparently, the Apple - OpenAI deal just closed!  One day before the voice assistant announcement :)\n\nGuess Apple decided that it couldn't make it on its own 🤷\n\nThe new Siri will be from OpenAI",
       "url": "https://x.com/bindureddy/status/1789905880193851725",
       "timestamp": "2024-05-13T06:29:51Z",
-      "likes": 9738,
-      "retweets": 1090,
+      "likes": 9734,
+      "retweets": 1089,
       "replies": 351,
       "media": [
         {
@@ -662,7 +662,7 @@
       "text": "AI has achieved transcendence.",
       "url": "https://x.com/AravSrinivas/status/1732076912292581579",
       "timestamp": "2023-12-05T16:38:10Z",
-      "likes": 31675,
+      "likes": 31667,
       "retweets": 927,
       "replies": 503,
       "media": [
@@ -680,7 +680,7 @@
       "text": "first and last time i ever wear one of these",
       "url": "https://x.com/sama/status/1726345564059832609",
       "timestamp": "2023-11-19T21:03:51Z",
-      "likes": 90985,
+      "likes": 90983,
       "retweets": 5514,
       "replies": 3393,
       "media": [
@@ -698,9 +698,9 @@
       "text": "i love you all. \n\ntoday was a weird experience in many ways. but one unexpected one is that it has been sorta like reading your own eulogy while you’re still alive. the outpouring of love is awesome.\n\none takeaway: go tell your friends how great you think they are.",
       "url": "https://x.com/sama/status/1725742088317534446",
       "timestamp": "2023-11-18T05:05:51Z",
-      "likes": 83573,
+      "likes": 83575,
       "retweets": 5552,
-      "replies": 3344,
+      "replies": 3343,
       "media": []
     },
     {
@@ -711,7 +711,7 @@
       "text": "i loved my time at openai. it was transformative for me personally, and hopefully the world a little bit. most of all i loved working with such talented people.\n\nwill have more to say about what’s next later. \n\n🫡",
       "url": "https://x.com/sama/status/1725631621511184771",
       "timestamp": "2023-11-17T21:46:53Z",
-      "likes": 88264,
+      "likes": 88255,
       "retweets": 8534,
       "replies": 5974,
       "media": []
@@ -724,8 +724,8 @@
       "text": "Taking revenge on ChatGPT! 🤣",
       "url": "https://x.com/bindureddy/status/1691669460875362744",
       "timestamp": "2023-08-16T04:33:23Z",
-      "likes": 10371,
-      "retweets": 840,
+      "likes": 10369,
+      "retweets": 839,
       "replies": 175,
       "media": [
         {
@@ -755,7 +755,7 @@
       "text": "This is huge: Llama-v2 is open source, with a license that authorizes commercial use!\n\nThis is going to change the landscape of the LLM market.\nLlama-v2 is available on Microsoft Azure and will be available on AWS, Hugging Face and other providers\n\nPretrained and fine-tuned",
       "url": "https://x.com/ylecun/status/1681336284453781505",
       "timestamp": "2023-07-18T16:13:02Z",
-      "likes": 14782,
+      "likes": 14780,
       "retweets": 3325,
       "replies": 378,
       "media": []
@@ -768,7 +768,7 @@
       "text": "Incredible how Stephen Wolfram toiled away in relative obscurity for ~15 years, only to wake up one day and find that Wolfram|Alpha is literally the perfect bridge from agentic AI to real world knowledge, errors included.\n\n“You can't connect the dots looking forward; you can only",
       "url": "https://x.com/swyx/status/1640491430874591232",
       "timestamp": "2023-03-27T23:10:10Z",
-      "likes": 6267,
+      "likes": 6266,
       "retweets": 674,
       "replies": 133,
       "media": [
@@ -790,7 +790,7 @@
       "text": "ChatGPT casually dropped an APP STORE 🤯\n\nIt can now:\n- browse the web (RIP Bing waitlist, cutoff)\n- write and run Python (RIP replit?)\n- access org info (RIP docsearch startups)\n- add third party plugins from OpenTable, Wolfram, Instacart, Zapier, etc)\n- developer SDK in preview",
       "url": "https://x.com/swyx/status/1638968071129030658",
       "timestamp": "2023-03-23T18:16:53Z",
-      "likes": 7642,
+      "likes": 7644,
       "retweets": 948,
       "replies": 123,
       "media": []
@@ -803,7 +803,7 @@
       "text": "Wow. GitHub CEO @ashtom just announced GitHub Copilot X: \n\n- Copilot Chat - \"ChatGPT-like experience in your editor\" powered by GPT-4\n- Copilot for Pull Requests - AI-generated descriptions for pull requests on GitHub\n- GitHub Copilot for Docs - chat for *any* company's repos and",
       "url": "https://x.com/swyx/status/1638550858073006089",
       "timestamp": "2023-03-22T14:39:02Z",
-      "likes": 7209,
+      "likes": 7207,
       "retweets": 1036,
       "replies": 130,
       "media": []
@@ -829,7 +829,7 @@
       "text": "The hottest new programming language is English",
       "url": "https://x.com/karpathy/status/1617979122625712128",
       "timestamp": "2023-01-24T20:14:18Z",
-      "likes": 72709,
+      "likes": 72710,
       "retweets": 8844,
       "replies": 2284,
       "media": []
@@ -842,7 +842,7 @@
       "text": "ChatGPT’s current killer app isn’t search, therapy, doing math, controlling browsers, emulating a virtual machine, or any of that other cherrypicked examples that come with huge disclaimers.\n\nIt’s a lot more quotidian: \n\nReformatting information from any format X to any format Y.",
       "url": "https://x.com/swyx/status/1610247438958481408",
       "timestamp": "2023-01-03T12:11:21Z",
-      "likes": 5265,
+      "likes": 5264,
       "retweets": 537,
       "replies": 80,
       "media": [
@@ -864,7 +864,7 @@
       "text": "By far, the most accurate representation of machine learning pipelines in the real world 🍿 😀",
       "url": "https://x.com/bindureddy/status/1552073812157403136",
       "timestamp": "2022-07-26T23:30:07Z",
-      "likes": 10909,
+      "likes": 10906,
       "retweets": 1545,
       "replies": 204,
       "media": []
@@ -895,9 +895,9 @@
       "text": "Listen, I can’t do miracles ok",
       "url": "https://x.com/elonmusk/status/1519495982723084290",
       "timestamp": "2022-04-28T01:57:27Z",
-      "likes": 2222311,
-      "retweets": 177017,
-      "replies": 67467,
+      "likes": 2222128,
+      "retweets": 177007,
+      "replies": 67462,
       "media": [
         {
           "type": "photo",
@@ -913,9 +913,9 @@
       "text": "Let’s make Twitter maximum fun!",
       "url": "https://x.com/elonmusk/status/1519495072802390016",
       "timestamp": "2022-04-28T01:53:50Z",
-      "likes": 2301765,
-      "retweets": 162199,
-      "replies": 98789,
+      "likes": 2301629,
+      "retweets": 162192,
+      "replies": 98787,
       "media": []
     },
     {
@@ -926,9 +926,9 @@
       "text": "Next I’m buying Coca-Cola to put the cocaine back in",
       "url": "https://x.com/elonmusk/status/1519480761749016577",
       "timestamp": "2022-04-28T00:56:58Z",
-      "likes": 4159961,
-      "retweets": 571518,
-      "replies": 166664,
+      "likes": 4159607,
+      "retweets": 571472,
+      "replies": 166657,
       "media": []
     },
     {
@@ -939,9 +939,9 @@
       "text": "🚀💫♥️ Yesss!!! ♥️💫🚀",
       "url": "https://x.com/elonmusk/status/1518677066325053441",
       "timestamp": "2022-04-25T19:43:22Z",
-      "likes": 2274771,
-      "retweets": 292743,
-      "replies": 127444,
+      "likes": 2274627,
+      "retweets": 292726,
+      "replies": 127431,
       "media": [
         {
           "type": "photo",
@@ -957,9 +957,9 @@
       "text": "I hope that even my worst critics remain on Twitter, because that is what free speech means",
       "url": "https://x.com/elonmusk/status/1518623997054918657",
       "timestamp": "2022-04-25T16:12:30Z",
-      "likes": 2814338,
-      "retweets": 310540,
-      "replies": 151767,
+      "likes": 2814171,
+      "retweets": 310522,
+      "replies": 151757,
       "media": []
     },
     {
@@ -983,7 +983,7 @@
       "text": "💁‍♂️ How to Play Long Term Games:\n\nSystems &gt; Goals\nDiscipline &gt; Motivation\nTrust &gt; Distrust\nPrinciples &gt; Tactics\nWriting &gt; Reading\nVulnerability &gt; Confidence\nNorth Stars &gt; Low Hanging Fruit\nTrends &gt; News\nHabits &gt; Sprints\nQuestions &gt; Answers\nProblems &gt; Solutions\nPeople &gt; Projects",
       "url": "https://x.com/swyx/status/1281424520100737025",
       "timestamp": "2020-07-10T03:06:27Z",
-      "likes": 6033,
+      "likes": 6039,
       "retweets": 927,
       "replies": 461,
       "media": []
@@ -996,7 +996,7 @@
       "text": "The problem with Facebook is not *just* the loss of your privacy and the fact that it can be used as a totalitarian panopticon. The more worrying issue, in my opinion, is its use of digital information consumption as a psychological control vector. Time for a thread",
       "url": "https://x.com/fchollet/status/976563870322999296",
       "timestamp": "2018-03-21T20:59:05Z",
-      "likes": 13978,
+      "likes": 13977,
       "retweets": 7438,
       "replies": 492,
       "media": []
@@ -1093,7 +1093,7 @@
       "media": []
     }
   ],
-  "updated": "2026-12-26T21:25:10Z",
+  "updated": "2026-12-27T04:27:19Z",
   "accounts": 13,
-  "successful_fetches": 4
+  "successful_fetches": 9
 }
